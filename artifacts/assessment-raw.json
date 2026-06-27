@@ -1,0 +1,572 @@
+{
+  "summary": {
+    "forms": 19,
+    "modules": 3,
+    "total_lines": 9551,
+    "ocx_dependencies": [
+      "COMDLG32.OCX",
+      "MSADODC.OCX",
+      "MSCOMCT2.OCX",
+      "MSCOMCTL.OCX",
+      "MSFLXGRD.OCX",
+      "MSMASK32.OCX"
+    ],
+    "control_usage": {
+      "VB.Form": 18,
+      "VB.PictureBox": 4,
+      "VB.Frame": 25,
+      "VB.Label": 175,
+      "MSComDlg.CommonDialog": 1,
+      "VB.ComboBox": 10,
+      "MSComCtl2.DTPicker": 8,
+      "MSMask.MaskEdBox": 2,
+      "VB.TextBox": 135,
+      "VB.Image": 6,
+      "VB.Shape": 1,
+      "VB.CommandButton": 45,
+      "VB.Line": 2,
+      "MSFlexGridLib.MSFlexGrid": 6,
+      "MSComctlLib.StatusBar": 10,
+      "VB.CheckBox": 6,
+      "MSComctlLib.ListView": 8,
+      "MSAdodcLib.Adodc": 3,
+      "MSComctlLib.ImageList": 3,
+      "MSComctlLib.Toolbar": 3,
+      "VB.MDIForm": 1,
+      "VB.Menu": 18,
+      "VB.Timer": 1
+    },
+    "data_access_pattern": {
+      "ADO": 68,
+      "DAO": 7
+    },
+    "error_handling": {
+      "Resume Next": 1,
+      "GoTo": 12
+    }
+  },
+  "per_form": {
+    "OfrmAccountProfile.frm": {
+      "form_name": "OfrmAccountProfile",
+      "lines": 1137,
+      "ocx_dependencies": [
+        "COMDLG32.OCX",
+        "MSCOMCT2.OCX",
+        "MSMASK32.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.PictureBox": 1,
+        "VB.Frame": 7,
+        "VB.Label": 21,
+        "MSComDlg.CommonDialog": 1,
+        "VB.ComboBox": 5,
+        "MSComCtl2.DTPicker": 2,
+        "MSMask.MaskEdBox": 2,
+        "VB.TextBox": 7,
+        "VB.Image": 3,
+        "VB.Shape": 1,
+        "VB.CommandButton": 1
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 1
+      },
+      "complexity_tier": "High"
+    },
+    "frmAbout.frm": {
+      "form_name": "frmAbout",
+      "lines": 143,
+      "ocx_dependencies": [],
+      "controls": {
+        "VB.Form": 1,
+        "VB.PictureBox": 1,
+        "VB.CommandButton": 1,
+        "VB.Line": 2,
+        "VB.Label": 4
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "Low"
+    },
+    "frmActionOrderReception.frm": {
+      "form_name": "frmActionOrderReception",
+      "lines": 558,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX",
+        "MSFLXGRD.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.TextBox": 15,
+        "VB.CommandButton": 3,
+        "MSFlexGridLib.MSFlexGrid": 1,
+        "MSComctlLib.StatusBar": 1,
+        "VB.Frame": 1,
+        "VB.Label": 14
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 2
+      },
+      "complexity_tier": "High"
+    },
+    "frmActionOrderRequest.frm": {
+      "form_name": "frmActionOrderRequest",
+      "lines": 570,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX",
+        "MSFLXGRD.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.TextBox": 17,
+        "VB.CommandButton": 3,
+        "MSFlexGridLib.MSFlexGrid": 1,
+        "MSComctlLib.StatusBar": 1,
+        "VB.Frame": 1,
+        "VB.Label": 16
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 2
+      },
+      "complexity_tier": "High"
+    },
+    "frmAddProductTo.frm": {
+      "form_name": "frmAddProductTo",
+      "lines": 470,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.CheckBox": 1,
+        "VB.CommandButton": 4,
+        "MSComctlLib.StatusBar": 1,
+        "VB.Frame": 1,
+        "VB.TextBox": 2,
+        "MSComctlLib.ListView": 2,
+        "VB.Label": 3
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "High"
+    },
+    "frmAddStockManual.frm": {
+      "form_name": "frmAddStockManual",
+      "lines": 577,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.CommandButton": 3,
+        "MSComctlLib.StatusBar": 1,
+        "VB.TextBox": 8,
+        "VB.Frame": 1,
+        "VB.Label": 11,
+        "MSComctlLib.ListView": 1
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 1
+      },
+      "complexity_tier": "High"
+    },
+    "frmAdjustStockManual.frm": {
+      "form_name": "frmAdjustStockManual",
+      "lines": 730,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "MSComctlLib.StatusBar": 1,
+        "VB.TextBox": 10,
+        "VB.Frame": 2,
+        "MSComctlLib.ListView": 2,
+        "VB.CommandButton": 3,
+        "VB.Label": 15
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 1
+      },
+      "complexity_tier": "High"
+    },
+    "frmCustomers.frm": {
+      "form_name": "frmCustomers",
+      "lines": 527,
+      "ocx_dependencies": [
+        "MSADODC.OCX",
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "MSAdodcLib.Adodc": 1,
+        "VB.Frame": 2,
+        "VB.TextBox": 15,
+        "VB.Label": 15,
+        "MSComctlLib.ImageList": 1,
+        "MSComctlLib.Toolbar": 1
+      },
+      "data_access_pattern": {
+        "ADO": 21,
+        "DAO": 2
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "High"
+    },
+    "frmLogin.frm": {
+      "form_name": "frmLogin",
+      "lines": 101,
+      "ocx_dependencies": [],
+      "controls": {
+        "VB.Form": 1,
+        "VB.TextBox": 2,
+        "VB.CommandButton": 2,
+        "VB.Label": 2
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "Low"
+    },
+    "frmMain.frm": {
+      "form_name": "frmMain",
+      "lines": 159,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.MDIForm": 1,
+        "MSComctlLib.StatusBar": 1,
+        "VB.Menu": 18
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "Medium"
+    },
+    "frmOrderAproval.frm": {
+      "form_name": "frmReceptionApproval",
+      "lines": 434,
+      "ocx_dependencies": [
+        "MSCOMCT2.OCX",
+        "MSCOMCTL.OCX",
+        "MSFLXGRD.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.CommandButton": 5,
+        "MSFlexGridLib.MSFlexGrid": 1,
+        "MSComctlLib.StatusBar": 1,
+        "VB.Frame": 1,
+        "VB.ComboBox": 1,
+        "VB.CheckBox": 2,
+        "VB.TextBox": 5,
+        "MSComCtl2.DTPicker": 2,
+        "VB.Label": 7
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "High"
+    },
+    "frmOrderReception.frm": {
+      "form_name": "frmOrderReception",
+      "lines": 807,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX",
+        "MSFLXGRD.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.TextBox": 12,
+        "MSFlexGridLib.MSFlexGrid": 1,
+        "MSComctlLib.StatusBar": 1,
+        "VB.CommandButton": 4,
+        "VB.Frame": 2,
+        "MSComctlLib.ListView": 1,
+        "VB.Label": 12
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 1
+      },
+      "complexity_tier": "High"
+    },
+    "frmOrderRequest.frm": {
+      "form_name": "frmOrderRequest",
+      "lines": 835,
+      "ocx_dependencies": [
+        "MSCOMCT2.OCX",
+        "MSCOMCTL.OCX",
+        "MSFLXGRD.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.TextBox": 11,
+        "MSFlexGridLib.MSFlexGrid": 1,
+        "MSComctlLib.StatusBar": 1,
+        "MSComCtl2.DTPicker": 2,
+        "VB.CommandButton": 4,
+        "VB.Frame": 2,
+        "MSComctlLib.ListView": 1,
+        "VB.Label": 13
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 1,
+        "GoTo": 1
+      },
+      "complexity_tier": "High"
+    },
+    "frmProducts.frm": {
+      "form_name": "frmProducts",
+      "lines": 470,
+      "ocx_dependencies": [
+        "MSADODC.OCX",
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.Frame": 1,
+        "VB.TextBox": 8,
+        "VB.ComboBox": 1,
+        "VB.CheckBox": 1,
+        "VB.Label": 9,
+        "MSAdodcLib.Adodc": 1,
+        "MSComctlLib.ImageList": 1,
+        "MSComctlLib.Toolbar": 1
+      },
+      "data_access_pattern": {
+        "ADO": 13,
+        "DAO": 2
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "High"
+    },
+    "frmProviders.frm": {
+      "form_name": "frmProviders",
+      "lines": 523,
+      "ocx_dependencies": [
+        "MSADODC.OCX",
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "MSAdodcLib.Adodc": 1,
+        "VB.Frame": 2,
+        "VB.TextBox": 14,
+        "VB.Label": 14,
+        "MSComctlLib.ImageList": 1,
+        "MSComctlLib.Toolbar": 1
+      },
+      "data_access_pattern": {
+        "ADO": 21,
+        "DAO": 2
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "High"
+    },
+    "frmRequestAproval.frm": {
+      "form_name": "frmRequestApproval",
+      "lines": 439,
+      "ocx_dependencies": [
+        "MSCOMCT2.OCX",
+        "MSCOMCTL.OCX",
+        "MSFLXGRD.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "VB.CommandButton": 5,
+        "MSFlexGridLib.MSFlexGrid": 1,
+        "MSComctlLib.StatusBar": 1,
+        "VB.Frame": 1,
+        "VB.ComboBox": 1,
+        "VB.CheckBox": 2,
+        "VB.TextBox": 5,
+        "MSComCtl2.DTPicker": 2,
+        "VB.Label": 7
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "High"
+    },
+    "frmSearch.frm": {
+      "form_name": "frmSearch",
+      "lines": 215,
+      "ocx_dependencies": [],
+      "controls": {
+        "VB.Form": 1,
+        "VB.CommandButton": 2,
+        "VB.PictureBox": 1,
+        "VB.ComboBox": 1,
+        "VB.TextBox": 1,
+        "VB.Label": 4,
+        "VB.Image": 1
+      },
+      "data_access_pattern": {
+        "ADO": 3,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "Medium"
+    },
+    "frmSplash.frm": {
+      "form_name": "frmSplash",
+      "lines": 50,
+      "ocx_dependencies": [],
+      "controls": {
+        "VB.Form": 1,
+        "VB.Timer": 1,
+        "VB.Image": 1
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "Medium"
+    },
+    "frmUsersManage.frm": {
+      "form_name": "frmUsersManage",
+      "lines": 500,
+      "ocx_dependencies": [
+        "MSCOMCTL.OCX"
+      ],
+      "controls": {
+        "VB.Form": 1,
+        "MSComctlLib.ListView": 1,
+        "VB.CommandButton": 5,
+        "VB.PictureBox": 1,
+        "VB.Frame": 1,
+        "VB.TextBox": 3,
+        "VB.ComboBox": 1,
+        "VB.Label": 8,
+        "VB.Image": 1
+      },
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      },
+      "complexity_tier": "High"
+    }
+  },
+  "per_module": {
+    "modConnection.bas": {
+      "lines": 22,
+      "data_access_pattern": {
+        "ADO": 10,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      }
+    },
+    "modFunctions.bas": {
+      "lines": 223,
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 0
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 3
+      }
+    },
+    "modMain.bas": {
+      "lines": 61,
+      "data_access_pattern": {
+        "ADO": 0,
+        "DAO": 1
+      },
+      "error_handling": {
+        "Resume Next": 0,
+        "GoTo": 0
+      }
+    }
+  }
+}
